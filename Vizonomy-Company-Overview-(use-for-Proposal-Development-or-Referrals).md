@@ -23,6 +23,7 @@ CARTO-Related
 * AIDSVu: http://map.aidsvu.org/map
 * HepVu: https://map.hepvu.org/map
 * Li & Fung: http://lifung.vizonomy.com/
+* UNDP: http://dashboard.effectivecooperation.org/
 
 Non-CARTO Related
 * World Bank Resilience Visualization: http://gfdrr.vizonomy.com/viewer (u: gfdrr p: resilience)
