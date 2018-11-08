@@ -92,11 +92,12 @@ Other Products & R&D
 ###
 ![](http://vizonomy.com/assets/screens/Screen_6.png)
 ###
-**Washington DC DOEE Flood Risk Viewer**
-###
-![](http://vizonomy.com/assets/screens/Screen_7.png)
-###
 **AIDSVu**
 ###
 ![](http://vizonomy.com/assets/screens/Screen_8.png)
+###
+**Washington DC DOEE Flood Risk Viewer**
+[http://dcfloodrisk.org/](http://dcfloodrisk.org/)
+###
+
 ###
