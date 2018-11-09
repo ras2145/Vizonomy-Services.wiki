@@ -201,10 +201,6 @@ Survey Builder Part III Module (w/Map)
 ###
 ![](https://cdn-images-1.medium.com/max/1600/1*ugximtXtgX0m0xsAXWkf2A.png)
 ###
-Analytics Dashboard 
-###
-![](https://cdn-images-1.medium.com/max/1600/1*TKNYTQ-84V1ym49KXDjO9w.png)
-###
 
 ***
 
@@ -382,5 +378,3 @@ _Vizonomy Atlas Mobility Solution_<br />
 _Sri Lank Flood Risk Portal_<br />
 _World Bank / GFDRR Climate Risk Assessment Tool_<br />
 ###
-_Concept Solution for Live Retail Analytics_<br />
-_Concept for Government Data Portal_<br />
