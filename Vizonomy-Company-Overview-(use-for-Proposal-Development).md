@@ -374,3 +374,13 @@ File Uploader
 ###
 ![](https://cdn-images-1.medium.com/max/1600/1*achRF4EH0FCJ8YvbQHz2zQ.jpeg)
 ###
+
+***
+
+**Arriving Week of November 12**
+_Vizonomy Atlas Mobility Solution_
+_Sri Lank Flood Risk Portal_
+_World Bank / GFDRR Climate Risk Assessment Tool_
+
+_Concept Solution for Live Retail Analytics_
+_Concept for Government Data Portal_
