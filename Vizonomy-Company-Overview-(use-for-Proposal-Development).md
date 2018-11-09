@@ -31,7 +31,7 @@ Non-CARTO Related
 
 Other Products & R&D
 * Augmented Reality (CARTO-Mapbox): http://vizonomy.com/assets/AR_VizonomyDemo.mov
-* ASTERRA Urban Resilience Platform: http://climate.vizonomy.com/ (*new version: http://54.218.35.45/sign-in)
+* ASTERRA Urban Resilience Platform: http://climate.vizonomy.com/
 * ATLAS Mobility Platform: http://vizonomy.com/atlas.html
 
 ## Services Overview ##
@@ -41,9 +41,9 @@ Other Products & R&D
 
 * **Data Visualization:** D3.JS primarily, though toolchest includes Google Charts and High Charts. http://vizonomy.com/data-visualization.html
 
-* **Mobile & Web Development:** Angular, React, Bootstrap (responsive design), Android/iOS Native. (site coming 7/3/18)
+* **Mobile & Web Development:** Angular, React, Bootstrap (responsive design), Android/iOS Native. 
 
-* **Augmented Reality:** Unity, Mapbox GL, ARCore (Android), testing on ARKit (iOS). (site coming 7/3/18)
+* **Augmented Reality:** Unity, Mapbox GL, ARCore (Android), testing on ARKit (iOS). 
 
 ## Resources ##
 * Vizonomy Services Deck: http://vizonomy.com/assets/Vizonomy_Services.pdf
@@ -51,22 +51,89 @@ Other Products & R&D
 * Case Studies: http://vizonomy.com/gallery.html
 * Clients/Customers: http://vizonomy.com/customer.html
 * Blog: https://medium.com/vizonomy
-***
+# 
 * Agriculture: http://vizonomy.com/agriculture.html
 * Business Intelligence: http://vizonomy.com/business-intelligence.html
-* Climate Resilience: http://climate.vizonomy.com/ (to include new version; site will be replaced in early July)
+* Climate Resilience: http://climate.vizonomy.com/ (*New Version released October 2018)
 * Government: http://vizonomy.com/government.html
 * Health: http://vizonomy.com/health.html
 * Natural Resources: http://vizonomy.com/natural-resources.html
 * Non-Profit: http://vizonomy.com/non-profit.html
 * Real Estate: http://vizonomy.com/real-estate.html
 * Smart Cities: http://vizonomy.com/smart-cities.html
-***
-**Logo**
+
+## **Logo**
 ###
 ![](http://vizonomy.com/assets/img/viz-logo-4.svg)
 ###
-**Screenshots**
+
+
+## **Screenshots**
+
+**WorldAware Notification Screen** <br />
+Concept Screens (Nov 2018)
+
+###
+Login
+###
+![](https://cdn-images-1.medium.com/max/1600/1*gg3SeclUGNteqWmiqbafsQ.png)
+###
+Asset Groups by Owner (map version)
+###
+![](https://cdn-images-1.medium.com/max/1600/1*Uu6uKGFksyTnNzWHXkJqdw.png)
+###
+Asset Groups by Owner (tabular version)
+###
+![](https://cdn-images-1.medium.com/max/1600/1*v82oozxzGOrOl5Ccud-jEw.png)
+###
+New Concept Showing Owners and their Assets
+###
+![](https://cdn-images-1.medium.com/max/1600/1*t_7bzRfRGcfkFsgtn45wqA.png)
+###
+New Concept Showing Asset Notification Module (based on WorldAware Alerts)
+###
+![](https://cdn-images-1.medium.com/max/1600/1*5VeVN2Atwvhkp0d5HTGL2A.png)
+###
+Clustering Notification Module
+###
+![](https://cdn-images-1.medium.com/max/1600/1*4kveaYu_pYVy5By-POcZRQ.png)
+###
+Country Limit Notification Module
+###
+![](https://cdn-images-1.medium.com/max/1600/1*8Tvw-kMhrXtR-w_PAFniYQ.png)
+###
+Concept User Management System
+###
+![](https://cdn-images-1.medium.com/max/1600/1*CwZkzrRBUvlZWlGEMPXesw.png)
+
+###
+**WorldAware Notification Screen** <br />
+Delivered Project Screens (Nov 2018) <br />
+[See Live Site](http://34.228.66.141:3000/dashboard) u: ## info@worldaware.com p: worldaware
+###
+Login
+###
+![](https://cdn-images-1.medium.com/max/1600/1*T0v4o16XQzpYWZvmMFCpYA.png)
+###
+Asset Groups by Owner (tabular version)
+###
+![](https://cdn-images-1.medium.com/max/1600/1*KPaAaEydVsOXU92O9kf6qw.png)
+###
+Asset Notification Module (based on WorldAware Alerts)
+###
+![](https://cdn-images-1.medium.com/max/1600/1*N9J5QNIK-9LcBnJhY5-ZpA.png)
+###
+Email Template Notification
+###
+![](https://cdn-images-1.medium.com/max/1600/1*8-g2isQyPQnYBazMzeuAWw.png)
+###
+###
+
+***
+
+
+***
+
 ###
 **ASTERRA Urban Resilience Platform**
 ###
@@ -88,17 +155,20 @@ Other Products & R&D
 ###
 ![](http://vizonomy.com/assets/screens/Screen_5.png)
 ###
-**iJET/WorldAware Notification screen**
-###
-![](http://vizonomy.com/assets/screens/Screen_6.png)
-###
+
+***
+
+
 **AIDSVu**
 ###
 ![](http://vizonomy.com/assets/screens/Screen_8.png)
 ###
 **Washington DC DOEE Flood Risk Viewer**
 [http://dcfloodrisk.org/](http://dcfloodrisk.org/)
-![](http://lifung.vizonomy.com/dcflood.png)
+![](https://cdn-images-1.medium.com/max/1600/1*eB1HLDVSZyFZ2OVRrU0dFw.png)
 ###
-
+**AIDSVu**
 ###
+![](http://vizonomy.com/assets/screens/Screen_8.png)
+###
+***
