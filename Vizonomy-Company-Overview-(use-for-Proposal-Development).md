@@ -360,6 +360,16 @@ Model Demand
 ***
 
 ###
+**Li&Fung (heavy animation, ~20 million points)**
+###
+Main (http://lifung.vizonomy.com/)
+###
+![](https://cdn-images-1.medium.com/max/1600/1*wd2himILTA92sfbKARw7vg.png)
+###
+
+***
+
+###
 **World Bank Zambia Mini-Grids Portal (only uploader shown below)**
 ###
 Login
