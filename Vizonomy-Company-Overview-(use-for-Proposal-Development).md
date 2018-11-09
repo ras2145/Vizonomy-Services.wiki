@@ -316,5 +316,60 @@ Report PDF
 ![](https://cdn-images-1.medium.com/max/1600/1*RK9tea15PxGYhdu8L_8ZMA.jpeg)
 ###
 
+***
 
+###
+**CARTO Proposal: Garland**
+###
+Home View - Light Version
+###
+![](https://cdn-images-1.medium.com/max/1600/1*bWelaUTpQ92VbK_W72XkRw.jpeg)
+###
+Home View - Dark Version
+###
+![](https://cdn-images-1.medium.com/max/1600/1*4I8UMBBi2qXGsJr_P1Fzpw.jpeg)
+###
 
+***
+
+###
+**CARTO Proposal: Instacart**
+###
+Login
+###
+![](https://cdn-images-1.medium.com/max/1600/1*g8mT1W_ScN5sGrCHzaserw.jpeg)
+###
+Edit Analysis
+###
+![](https://cdn-images-1.medium.com/max/1600/1*tGpv1gd717Ikuerl1Ol6TA.jpeg)
+###
+Analysis w/Hover
+###
+![](https://cdn-images-1.medium.com/max/1600/1*J79yVdDvJy7UTTKylKzhNA.jpeg)
+###
+Job Management
+###
+![](https://cdn-images-1.medium.com/max/1600/1*MfVybpEnkMbcY8XmaT3BNw.jpeg)
+###
+Compare Analysis
+###
+![](https://cdn-images-1.medium.com/max/1600/1*BhXLAktY_-jInL4cAL47-A.jpeg)
+###
+Model Demand
+###
+![](https://cdn-images-1.medium.com/max/1600/1*D0Fu2XehC6D2Xu3zOyY_jA.jpeg)
+###
+
+***
+
+###
+**World Bank Zambia Mini-Grids Portal (only uploader shown below)**
+###
+Login
+###
+![](https://cdn-images-1.medium.com/max/1600/1*3YYQZOFKmToaF9mxv1P6BQ.jpeg)
+###
+File Uploader
+###
+![](https://cdn-images-1.medium.com/max/1600/1*achRF4EH0FCJ8YvbQHz2zQ.jpeg)
+###
