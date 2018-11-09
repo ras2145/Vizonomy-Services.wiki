@@ -98,7 +98,7 @@ Other Products & R&D
 ###
 **Washington DC DOEE Flood Risk Viewer**
 [http://dcfloodrisk.org/](http://dcfloodrisk.org/)
-![](http://vizonomy.com/assets/screens/Screen_7.png)
+![](https://p3plcpnl0650.prod.phx3.secureserver.net:2083/cpsess8203776946/frontend/gl_paper_lantern/filemanager/showfile.html?file=DCFlood.png&fileop=&dir=%2Fhome%2Fbcfd8ouftaje%2Fpublic_html%2Fassets&dirop=&charset=&file_charset=&baseurl=&basedir=)
 ###
 
 ###
