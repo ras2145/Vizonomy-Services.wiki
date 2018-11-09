@@ -211,6 +211,7 @@ Analytics Dashboard
 w/NowCasting Live Data and OASIS Integration due January 2019 <br />
 ###
 Login
+
 ###
 ![](https://cdn-images-1.medium.com/max/1600/1*KMHsA54G1FXWTzig9Xlzkg.png)
 ###
@@ -222,10 +223,47 @@ Long-Term Flood Projections
 ###
 ![](https://cdn-images-1.medium.com/max/1600/1*jSER-Q8pTROM85VImkP-cQ.png)
 ###
-Current ASTERRA Climate Risk Terminal (Version 3)**
+Current ASTERRA Climate Risk Terminal (Version 3)
 ###
 ![](http://vizonomy.com/assets/screens/Screen_1.png)
 
+***
+
+**Washington DC Flood Risk Portal** <br />
+[See Live Site](http://dcfloodrisk.org/) <br />
+###
+![](https://cdn-images-1.medium.com/max/1600/1*eB1HLDVSZyFZ2OVRrU0dFw.png)
+###
+
+***
+
+**AIDSVu** <br />
+Home Screen
+###
+![](http://vizonomy.com/assets/screens/Screen_8.png)
+###
+Home Screen w/Print Function
+###
+![](https://cdn-images-1.medium.com/max/1600/1*PIwLDo_OlMPfDTfZmPdoNw.png)
+###
+Permutation & Messaging File Uploader - Login
+###
+![](https://cdn-images-1.medium.com/max/1600/1*H_Cjn8y1n9K7e-fSE101qQ.png)
+###
+Permutation & Messaging File Uploader - Home View
+###
+![](https://cdn-images-1.medium.com/max/1600/1*zH2PAaf8R6AfS1Bx_pBekQ.png)
+###
+Concept Site - HIV Continuum Part I
+###
+![](https://cdn-images-1.medium.com/max/1600/1*KJSLGWclUlo-pAlWbsgsrw.png)
+###
+Concept Site - HIV Continuum Part II
+###
+![](https://cdn-images-1.medium.com/max/1600/1*M7x-25bZ4Nh8dGmaBES05A.png)
+###
+
+***
 
 ###
 **Vodafone Concept Design: Smart Cities Platform**
@@ -244,17 +282,3 @@ Current ASTERRA Climate Risk Terminal (Version 3)**
 ###
 ![](http://vizonomy.com/assets/screens/Screen_5.png)
 ###
-
-**AIDSVu**
-###
-![](http://vizonomy.com/assets/screens/Screen_8.png)
-###
-**Washington DC DOEE Flood Risk Viewer**
-[http://dcfloodrisk.org/](http://dcfloodrisk.org/)
-![](https://cdn-images-1.medium.com/max/1600/1*eB1HLDVSZyFZ2OVRrU0dFw.png)
-###
-**AIDSVu**
-###
-![](http://vizonomy.com/assets/screens/Screen_8.png)
-###
-***
