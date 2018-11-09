@@ -131,7 +131,44 @@ Email Template Notification
 
 ***
 
-
+**Demo: Agricultural Remote Sensing and Task Management System** <br />
+Vizonomy Concept (Nov 2018) <br />
+###
+Login
+###
+![](https://cdn-images-1.medium.com/max/1600/1*yv6k95BmlRx1WBHQc6sVdw.png)
+###
+Home View (sidebar collapsed)
+###
+![](https://cdn-images-1.medium.com/max/1600/1*gRMghUprkAdSWstrPLrzNA.png)
+###
+Home View (sidebar expanded)
+###
+![](https://cdn-images-1.medium.com/max/1600/1*QuwrMNynRa1in_SGuFO1mA.png)
+###
+Home View (year selection)
+###
+![](https://cdn-images-1.medium.com/max/1600/1*K3kFzqpFlkb5yAX3s9x36A.png)
+###
+Home View (add task)
+###
+![](https://cdn-images-1.medium.com/max/1600/1*Kjko_50w1HWCr_8CdmkS7A.png)
+###
+Create Field Module
+###
+![](https://cdn-images-1.medium.com/max/1600/1*4UTjuyA3ZuK8ixrKEbrSKQ.png)
+###
+Add Notes Module
+###
+![](https://cdn-images-1.medium.com/max/1600/1*zrt9Z6XHPbLp67FIhXeu_Q.png)
+###
+Warehouse Inventory Module
+###
+![](https://cdn-images-1.medium.com/max/1600/1*qKTHJBPzvFr4z1b2o2h8jA.png)
+###
+Reports / Planner Module
+###
+![](https://cdn-images-1.medium.com/max/1600/1*Pfi8N8ooKnCXGXM5i_W0Dw.png)
 ***
 
 ###
