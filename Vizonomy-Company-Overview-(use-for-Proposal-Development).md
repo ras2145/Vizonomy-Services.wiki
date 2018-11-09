@@ -3,7 +3,8 @@ This page provides a snapshot of Vizonomy: its team, capabilities, past projects
 ## Vizonomy Core Team ##
 * Ricardo Saavedra, Founder and CEO, ricardo@vizonomy.com
 * Jairo Anaya, Project Manager, jairo@vizonomy.com
-* Gabriel Safadi, Lead Technical Manager/Developer, gabriel@vizonomy.com 
+* Gabriel Safadi, Lead Technical Manager/Developer, gabriel@vizonomy.com
+* Jorge Monroy, Lead on CARTO Projects, jorge@vizonomy.com  
 
 ## Company Overview ##
 
