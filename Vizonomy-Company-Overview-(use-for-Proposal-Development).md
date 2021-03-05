@@ -12,7 +12,7 @@ Vizonomy is a leading Design & Consulting firm for data science, web visualizati
 
 Our team works with every imaginable type of data, from modeling algorithms and mobility information, to real-time sensor data and various API feeds. We combine and analyze data to derive insight and build tools that ultimately tell powerful stories. Our clients include Fortune 500 companies, start-ups, multilateral organizations, and dozens of government agencies.
 
-Whether it is building a geospatial notification system for a reinsurer or developing an origin-destination mapping dashboard for a city, our team of +27 data scientists, engineers, and designers can help your organization approach your solution strategically and leverage the latest in mapping and visualization technologies.
+Whether it is building a geospatial notification system for a reinsurer or developing an origin-destination mapping dashboard for a city, our team of +32 data scientists, engineers, and designers can help your organization approach your solution strategically and leverage the latest in mapping and visualization technologies.
 Our partners need scalable, resilient tools for their mission critical operations. We leverage the security, power, flexibility, and sustainability that only open source software can provide. Common tools that we use include Mapbox, CARTO, d3.js, MongoDB, React, Angular and GDAL.
 
 Ultimately, we build tools that people love. Thoughtfulness, intentionality, and quality design define every project. This ensures that our work benefits your audience and your goals.
